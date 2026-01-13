@@ -1,0 +1,212 @@
+{
+  "dinoMappings": [
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Allo_Character_BP.S_Allo_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Allosaurus/Allo_Character_BP.Allo_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Ankylo_Character_BP.S_Ankylo_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Ankylo/Ankylo_Character_BP.Ankylo_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Basilosaurus_Character_BP.S_Basilosaurus_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Basilosaurus/Basilosaurus_Character_BP.Basilosaurus_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Carcha_Character_BP.S_Carcha_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Carcharodontosaurus/Carcha_Character_BP.Carcha_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Cat_Character_BP.S_Cat_Character_BP",
+      "toClass": "/Game/ASA/Dinos/Cat/Cat_Character_BP.Cat_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Ceratosaurus_Character_BP_ASA.S_Ceratosaurus_Character_BP_ASA",
+      "toClass": "/Game/ASA/Dinos/Ceratosaurus/Dinos/Ceratosaurus_Character_BP_ASA_C.Ceratosaurus_Character_BP_ASA"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Daeodon_Character_BP.S_Daeodon_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Daeodon/Daeodon_Character_BP.Daeodon_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Deinonychus_Character_BP.S_Deinonychus_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Raptor/Uberraptor/Deinonychus_Character_BP.Deinonychus_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_DeinosuchusASA_Character_BP.S_DeinosuchusASA_Character_BP",
+      "toClass": "/Game/ASA/Dinos/Deinosuchus/Deinosuchusasa_Character_BP.Deinosuchusasa_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Direbear_Character_BP.S_Direbear_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Direbear/Direbear_Character_BP.Direbear_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Direwolf_Character_BP.S_Direwolf_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Direwolf/Direwolf_Character_BP.Direwolf_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Doed_Character_BP.S_Doed_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Doedicurus/Doed_Character_BP.Doed_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Dunkle_Character_BP.S_Dunkle_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Dunkleosteus/Dunkle_Character_BP.Dunkle_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Fasola_Character_BP.S_Fasola_Character_BP",
+      "toClass": "/Game/ASA/Dinos/Fasolasuchus/Fasola_Character_BP.Fasola_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Wyvern_Character_BP_Fire.S_Wyvern_Character_BP_Fire",
+      "toClass": "/Game/ScorchedEarth/Dinos/Wyvern/Wyvern_Character_BP_Fire.Wyvern_Character_BP_Fire"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Wyvern_Character_BP_Lightning.S_Wyvern_Character_BP_Lightning",
+      "toClass": "/Game/ScorchedEarth/Dinos/Wyvern/Wyvern_Character_BP_Lightning.Wyvern_Character_BP_Lightning"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Griffin_Character_BP.S_Griffin_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Griffin/Griffin_Character_BP.Griffin_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Wyvern_Character_BP_Ice.S_Wyvern_Character_BP_Ice",
+      "toClass": "/Game/ASA/Dinos/IceWyvern/Wyvern_Character_BP_Ice.Wyvern_Character_BP_Ice"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Maelizard_Character_BP.S_Maelizard_Character_BP",
+      "toClass": "/Game/ASA/Dinos/Maelizard/Maelizard_Character_BP.Maelizard_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Mantis_Character_BP.S_Mantis_Character_BP",
+      "toClass": "/Game/ScorchedEarth/Dinos/Mantis/Mantis_Character_BP.Mantis_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Megalodon_Character_BP.S_Megalodon_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Megalodon/Megalodon_Character_BP.Megalodon_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Megalosaurus_Character_BP.S_Megalosaurus_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Megalosaurus/Megalosaurus_Character_BP.Megalosaurus_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Megaraptor_Character_BP.S_Megaraptor_Character_BP",
+      "toClass": "/Game/ASA/Dinos/Megaraptor/ValMegaraptor_Character_BP.ValMegaraptor_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Mosa_Character_BP.S_Mosa_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Mosasaurus/Mosa_Character_BP.Mosa_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Otter_Character_BP.S_Otter_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP.Otter_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Plesiosaur_Character_BP.S_Plesiosaur_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Plesiosaur/Plesiosaur_Character_BP.Plesiosaur_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Wyvern_Character_BP_Poison.S_Wyvern_Character_BP_Poison",
+      "toClass": "/Game/ScorchedEarth/Dinos/Wyvern/Wyvern_Character_BP_Poison.Wyvern_Character_BP_Poison"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_QueenBee_Character_BP.S_QueenBee_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Bee/Bee_Queen_Character_BP.Bee_Queen_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Rex_Character_BP.S_Rex_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Rex/Rex_Character_BP.Rex_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Xenomorph_Character_BP_Male_Tamed.S_Xenomorph_Character_BP_Male_Tamed",
+      "toClass": "/Game/Aberration/Dinos/Nameless/Xenomorph_Character_BP_Male.Xenomorph_Character_BP_Male"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Rhynio_Character_BP.S_Rhynio_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Rhyniognatha/Rhynio_Character_BP.Rhynio_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_RockDrake_Character_BP.S_RockDrake_Character_BP",
+      "toClass": "/Game/Aberration/Dinos/RockDrake/RockDrake_Character_BP.RockDrake_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_LanternGoat_Character_BP.S_LanternGoat_Character_BP",
+      "toClass": "/Game/Aberration/Dinos/LanternGoat/LanternGoat_Character_BP.LanternGoat_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Owl_Character_BP.S_Owl_Character_BP",
+      "toClass": "/Game/Extinction/Dinos/Owl/Owl_Character_BP.Owl_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Spino_Character_BP.S_Spino_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Spino/Spino_Character_BP.Spino_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Therizino_Character_BP.S_Therizino_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Therizinosaurus/Therizino_Character_BP.Therizino_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Thylacoleo_Character_BP.S_Thylacoleo_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Thylacoleo/Thylacoleo_Character_BP.Thylacoleo_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Trike_Character_BP.S_Trike_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Trike/trike_Character_BP.Trike_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Equus_Character_BP_Unicorn.S_Equus_Character_BP_Unicorn",
+      "toClass": "/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP.Equus_Character_BP"
+    },
+    {
+      "fromClass": "/Game/Mods/912815/SDinoVariants/Variants/Sdinovariants/S_Spindles_Character_BP.S_Spindles_Character_BP",
+      "toClass": "/Game/Extinction/Dinos/Spindles/Spindles_Character_BP.Spindles_Character_BP"
+    },
+    {
+      "fromClass": "/AACeratosaurus/Dinos/CeratosaurusAA_Character_BP.CeratosaurusAA_Character_BP",
+      "toClass": "/Game/ASA/Dinos/Ceratosaurus/Dinos/Ceratosaurus_Character_BP_ASA.Ceratosaurus_Character_BP_ASA"
+    },
+    {
+      "fromClass": "/AADeinosuchus/Dinos/DeinosuchusAA_Character_BP.DeinosuchusAA_Character_BP",
+      "toClass": "/Game/ASA/Dinos/Deinosuchus/DeinosuchusASA_Character_BP.DeinosuchusASA_Character_BP"
+    },
+    {
+      "fromClass": "/AAXipachtinus/Dinos/XiphactinusAA_Character_BP.XiphactinusAA_Character_BP",
+      "toClass": "/Game/ASA/Dinos/Xiphactinus/Dinos/Xiphactinus_Character_BP_ASA.Xiphactinus_Character_BP_ASA"
+    },
+    {
+      "fromClass": "/AAArchelon/Dinos/ArchelonAA_Character_BP.ArchelonAA_Character_BP",
+      "toClass": "/Game/ASA/Dinos/Archelon/Dinos/Archelon_Character_BP_ASA.Archelon_Character_BP_ASA"
+    },
+    {
+      "fromClass": "/AADeinotherium/Dinos/DeinotheriumAA_Character_BP.DeinotheriumAA_Character_BP",
+      "toClass": "/Game/ASA/Dinos/Deinotherium/Dinos/DeinotheriumASA_Character_BP.DeinotheriumASA_Character_BP"
+    },
+    {
+      "fromClass": "/AAHelicoprion/Dinos/HelicoprionAA_Character_BP.HelicoprionAA_Character_BP_C",
+      "toClass": "/Game/ASA/Dinos/Helicoprion/Helicoprion_Character_BP.Helicoprion_Character_BP"
+    },
+    {
+      "fromClass": "/AAXipachtinus/Dinos/XiphactinusAA_Abyssal_Character_BP.XiphactinusAA_Abyssal_Character_BP",
+      "toClass": "/Game/ASA/Dinos/Xiphactinus/Dinos/Xiphactinus_Character_BP_ASA.Xiphactinus_Character_BP_ASA"
+    },
+    {
+      "fromClass": "/Atlas_Felis/Cat/Felis_Character_BP.Felis_Character_BP_C",
+      "toClass": "/Game/ASA/Dinos/Cat/Cat_Character_BP.Cat_Character_BP"
+    },
+    {
+      "fromClass": "/Atlas_Felis/Cat/Felis_Character_BP_Scorched.Felis_Character_BP_Scorched_C",
+      "toClass": "/Game/ASA/Dinos/Cat/Cat_Character_BP.Cat_Character_BP"
+    },
+    {
+      "fromClass": "/Atlas_Felis/Cat/Felis_Character_BP_Aberrant.Felis_Character_BP_Aberrant_C",
+      "toClass": "/Game/ASA/Dinos/Cat/Cat_Character_BP.Cat_Character_BP"
+    },
+    {
+      "fromClass": "/Gryphons/Subspecies/Mountain/Gryphon_Character_BP.Gryphon_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Griffin/Griffin_Character_BP.Griffin_Character_BP"
+    },
+    {
+      "fromClass": "/Gryphons/Subspecies/Arctic/Gryphon_Arctic_Character_BP.Gryphon_Arctic_Character_BP",
+      "toClass": "/Game/PrimalEarth/Dinos/Griffin/Griffin_Character_BP.Griffin_Character_BP"
+    }
+  ]
+}
